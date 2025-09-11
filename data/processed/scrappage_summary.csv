@@ -1,0 +1,6 @@
+country,scheme_start_year,vehicles_scrapped,vehicle_type,brand,typical_weight_tons,avg_age_years,leakage_evidence
+United States,2009,675471,passenger_vehicle,,1.5,13,"Reports of some trade-in vehicles exported despite scrap requirements"
+Germany,2009,1900000,passenger_vehicle,,1.4,12,"Media reports noted used cars sold to Eastern Europe instead of scrappage"
+United Kingdom,2009,392000,passenger_vehicle,,1.3,13,"Reports of used cars exported to Africa and Eastern Europe"
+France,2009,560000,passenger_vehicle,,1.3,14,"Some cars resold abroad despite incentives"
+Japan,2009,1000000,passenger_vehicle,,1.2,13,"Used cars exported to Southeast Asia after program"
